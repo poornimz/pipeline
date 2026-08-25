@@ -1,10 +1,10 @@
 #!/bin/bash
 
 # Configuration
-IN_DIR="$HOME/project-satellite-pipeline/incoming"
-PROC_DIR="$HOME/project-satellite-pipeline/processing"
-LOG_FILE="$HOME/project-satellite-pipeline/logs/pipeline.log"
-PYTHON_SCRIPT="$HOME/project-satellite-pipeline/scripts/processor.py"
+IN_DIR="$HOME/project-pipeline/incoming"
+PROC_DIR="$HOME/project-pipeline/processing"
+LOG_FILE="$HOME/project-pipeline/logs/pipeline.log"
+PYTHON_SCRIPT="$HOME/project-pipeline/scripts/processor.py"
 
 # Ensure directories exist
 mkdir -p "$PROC_DIR"
