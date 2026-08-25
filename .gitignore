@@ -1,0 +1,6 @@
+incoming/*.tif
+processing/*.tif
+archive/
+venv/
+logs/*.log
+__pycache__/
